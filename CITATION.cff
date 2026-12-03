@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite the paper below."
+title: "outreach-roster-check"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Yasin
+    given-names: Husam N.
+    affiliation: "Dhofar University"
+preferred-citation:
+  type: article
+  title: "AI Coding Agents for Early Warning in Academic Advising: Higher Reported Performance Can Mean Fewer At-Risk Students Reached"
+  authors:
+    - family-names: Yasin
+      given-names: Husam N.
+  status: in-preparation
